@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -25,7 +25,7 @@
     <properties>
         <java.version>21</java.version>
         <modelmapper.version>3.2.8</modelmapper.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <!-- Overrides Boot 4.1.2's 5.30.0 (CVE-2026-63337, -69219, -69220, -75516); remove once Boot manages >= 5.34 -->
         <rabbit-amqp-client.version>5.37.1</rabbit-amqp-client.version>
     </properties>
